@@ -1,0 +1,127 @@
+body {
+    background-color: grey;
+    overflow-x: hidden;
+}
+
+
+
+h1{
+    background-color: grey;
+    border : solid black ;
+    margin : 0px ;
+    padding:10px;
+    text-align: center;
+    font-size:xx-large;
+    font-weight: 900;
+    color: #fff;
+    text-shadow:
+        0 0 7px grey,
+        0 0 10px grey,
+        0 0 21px grey,
+        0 0 42px aqua,
+        0 0 82px aqua,
+        0 0 92px aqua,
+        0 0 102px aqua,
+        0 0 151px aqua;
+}
+
+
+h3 {
+    text-align: center;
+}
+
+div section article {
+    background-color: lightgrey;
+    border  :solid black ;
+}
+
+nav div div ul li {
+    background-color: grey;
+    border  :solid black ;
+}
+
+nav div div ul li a:hover {
+    background-color: lightblue;
+    border  :solid black ;
+    color : lightblue ;
+}
+
+#etudes {
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    font-size: larger;
+}    
+
+#co {
+    border-left: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   /* centre verticalement */
+    align-items: center;       /* centre horizontalement */
+    font-size: 2rem;
+    text-align: center;
+}
+
+
+
+#monnom{
+    border-right: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   /* centre verticalement */
+    align-items: center;       /* centre horizontalement */
+    font-size: 2rem;
+    text-align: center;
+}
+
+
+#photo {
+    border-right: none;
+    border-left: none;
+    padding: 0px;
+    margin: 0px;
+    display: flex;
+    justify-content: center;  /* centre horizontalement */
+    align-items: center;      /* centre verticalement */
+}
+
+
+
+#formation, #experience {
+    text-align: center;
+    background-color: grey;
+}
+
+#debut {
+    text-align: center;
+}
+
+#bouton {
+    border: none;
+}
+
+
+
+/* Onglet ouvert */
+.accordion-button:not(.collapsed) {
+    background-color: aquamarine;
+    color: black; 
+    font-weight: bold;
+}
+
+/* Onglet fermé */
+.accordion-button.collapsed {
+    background-color: grey;
+    color: black;
+    font-weight: bold;
+}
+
+
+
+footer {
+    border: solid black 2px;
+}
+
+
