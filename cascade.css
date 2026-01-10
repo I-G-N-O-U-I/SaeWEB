@@ -102,6 +102,56 @@ nav div div ul li a:hover {
     border: none;
 }
 
+#EnglishAttest {
+    border-radius: 25px;
+    border: solid green 2px;
+    margin: 0px;
+}
+
+/* Partie spéciale pour la page compétences */
+.table {
+            background-color: lightgray ;
+            margin: 0px;
+        }
+                .icon {
+          cursor: pointer;
+          font-size: 40px;
+        }
+
+        /* vidéo cachée par défaut */
+        .video {
+          display: none;
+          margin-top: 10px;
+        }
+
+        /* image de l'attestation cachée par défaut */
+        .attestation {
+          display: none;
+          margin-top: 10px;
+        }
+
+        /* afficher la vidéo quand la checkbox est cochée */
+        #toggle-video:checked + .icon + .video {
+          display: block;
+        }
+
+        /* afficher l'image quand la checkbox est cochée */
+        #toggle-image:checked + .icon + .attestation {
+          display: block;
+        }
+
+
+/* Partie spéciale pour la page projet professionnel sur sa propre page car elle impactait les autres pages*/
+
+
+/* Partie spéciale pour la page hobbies */
+
+#movies{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+}
+
+
 
 
 /* Onglet ouvert */
@@ -122,6 +172,7 @@ nav div div ul li a:hover {
 
 footer {
     border: solid black 2px;
+    text-align: center;
 }
 
 
