@@ -108,6 +108,22 @@ nav div div ul li a:hover {
     margin: 0px;
 }
 
+/* Onglet ouvert */
+.accordion-button:not(.collapsed) {
+    background-color: aquamarine;
+    color: black; 
+    font-weight: bold;
+}
+
+/* Onglet fermé */
+.accordion-button.collapsed {
+    background-color: grey;
+    color: black;
+    font-weight: bold;
+}
+
+
+
 /* Partie spéciale pour la page compétences */
 .table {
             background-color: lightgray ;
@@ -152,21 +168,17 @@ nav div div ul li a:hover {
 }
 
 
+/* Partie pour la page des liens */
+
+.liste {
+            display: grid;
+            grid-template-columns: 1fr;
+            place-items: center;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
 
 
-/* Onglet ouvert */
-.accordion-button:not(.collapsed) {
-    background-color: aquamarine;
-    color: black; 
-    font-weight: bold;
-}
-
-/* Onglet fermé */
-.accordion-button.collapsed {
-    background-color: grey;
-    color: black;
-    font-weight: bold;
-}
 
 
 
